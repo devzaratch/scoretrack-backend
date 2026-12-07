@@ -1,0 +1,1101 @@
+[
+  {
+    "source": "openligadb",
+    "match": {
+      "match_id": 72214,
+      "league_id": 4741,
+      "league": "1. Fußball-Bundesliga 2024/2025",
+      "status": "FT",
+      "match_time": "2024-08-23T18:30:00Z",
+      "time": "01:30",
+      "home_team": {
+        "id": 87,
+        "name": "Borussia Mönchengladbach",
+        "score": 2
+      },
+      "away_team": {
+        "id": 6,
+        "name": "Bayer 04 Leverkusen",
+        "score": 3
+      }
+    },
+    "detail": {
+      "data_source": "openligadb",
+      "general": {
+        "venue": "Borussia Park",
+        "round": "1. Spieltag",
+        "leagueId": 4741,
+        "leagueName": "1. Fußball-Bundesliga 2024/2025",
+        "matchTimeUTC": "2024-08-23T18:30:00Z"
+      },
+      "header": {
+        "teams": [
+          {
+            "id": 87,
+            "name": "Borussia Mönchengladbach",
+            "score": 2
+          },
+          {
+            "id": 6,
+            "name": "Bayer 04 Leverkusen",
+            "score": 3
+          }
+        ],
+        "status": {
+          "started": true,
+          "finished": true,
+          "short": "FT",
+          "liveTime": "FT",
+          "utcTime": "2024-08-23T18:30:00Z",
+          "scoreStr": "2 - 3",
+          "startTimeStr": "01:30",
+          "leagueId": 4741,
+          "leagueName": "1. Fußball-Bundesliga 2024/2025"
+        }
+      },
+      "content": {
+        "matchFacts": {
+          "events": {
+            "events": [
+              {
+                "time": "12",
+                "type": "goal",
+                "isHome": false,
+                "player": "Granit Xhaka",
+                "score": "0 - 1"
+              },
+              {
+                "time": "38",
+                "type": "goal",
+                "isHome": false,
+                "player": "F. Wirtz",
+                "score": "0 - 2"
+              },
+              {
+                "time": "59",
+                "type": "goal",
+                "isHome": true,
+                "player": "N. Elvedi",
+                "score": "1 - 2"
+              },
+              {
+                "time": "85",
+                "type": "goal",
+                "isHome": true,
+                "player": "T. Kleindienst",
+                "score": "2 - 2"
+              },
+              {
+                "time": "90",
+                "type": "goal",
+                "isHome": false,
+                "player": "F. Wirtz",
+                "score": "2 - 3"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "source": "openligadb",
+    "match": {
+      "match_id": 72215,
+      "league_id": 4741,
+      "league": "1. Fußball-Bundesliga 2024/2025",
+      "status": "FT",
+      "match_time": "2024-08-24T13:30:00Z",
+      "time": "20:30",
+      "home_team": {
+        "id": 1635,
+        "name": "RB Leipzig",
+        "score": 1
+      },
+      "away_team": {
+        "id": 129,
+        "name": "VfL Bochum",
+        "score": 0
+      }
+    },
+    "detail": {
+      "data_source": "openligadb",
+      "general": {
+        "round": "1. Spieltag",
+        "leagueId": 4741,
+        "leagueName": "1. Fußball-Bundesliga 2024/2025",
+        "matchTimeUTC": "2024-08-24T13:30:00Z"
+      },
+      "header": {
+        "teams": [
+          {
+            "id": 1635,
+            "name": "RB Leipzig",
+            "score": 1
+          },
+          {
+            "id": 129,
+            "name": "VfL Bochum",
+            "score": 0
+          }
+        ],
+        "status": {
+          "started": true,
+          "finished": true,
+          "short": "FT",
+          "liveTime": "FT",
+          "utcTime": "2024-08-24T13:30:00Z",
+          "scoreStr": "1 - 0",
+          "startTimeStr": "20:30",
+          "leagueId": 4741,
+          "leagueName": "1. Fußball-Bundesliga 2024/2025"
+        }
+      },
+      "content": {
+        "matchFacts": {
+          "events": {
+            "events": [
+              {
+                "time": "59",
+                "type": "goal",
+                "isHome": true,
+                "player": "A. Nusa",
+                "score": "1 - 0"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "source": "openligadb",
+    "match": {
+      "match_id": 72217,
+      "league_id": 4741,
+      "league": "1. Fußball-Bundesliga 2024/2025",
+      "status": "FT",
+      "match_time": "2024-08-24T13:30:00Z",
+      "time": "20:30",
+      "home_team": {
+        "id": 175,
+        "name": "TSG Hoffenheim",
+        "score": 3
+      },
+      "away_team": {
+        "id": 104,
+        "name": "Holstein Kiel",
+        "score": 2
+      }
+    },
+    "detail": {
+      "data_source": "openligadb",
+      "general": {
+        "round": "1. Spieltag",
+        "leagueId": 4741,
+        "leagueName": "1. Fußball-Bundesliga 2024/2025",
+        "matchTimeUTC": "2024-08-24T13:30:00Z"
+      },
+      "header": {
+        "teams": [
+          {
+            "id": 175,
+            "name": "TSG Hoffenheim",
+            "score": 3
+          },
+          {
+            "id": 104,
+            "name": "Holstein Kiel",
+            "score": 2
+          }
+        ],
+        "status": {
+          "started": true,
+          "finished": true,
+          "short": "FT",
+          "liveTime": "FT",
+          "utcTime": "2024-08-24T13:30:00Z",
+          "scoreStr": "3 - 2",
+          "startTimeStr": "20:30",
+          "leagueId": 4741,
+          "leagueName": "1. Fußball-Bundesliga 2024/2025"
+        }
+      },
+      "content": {
+        "matchFacts": {
+          "events": {
+            "events": [
+              {
+                "time": "6",
+                "type": "goal",
+                "isHome": true,
+                "player": "A. Kramaric",
+                "score": "1 - 0"
+              },
+              {
+                "time": "37",
+                "type": "goal",
+                "isHome": true,
+                "player": "A. Kramaric",
+                "score": "2 - 0"
+              },
+              {
+                "time": "63",
+                "type": "goal",
+                "isHome": false,
+                "player": "A. Bernhardsson",
+                "score": "2 - 1"
+              },
+              {
+                "time": "87",
+                "type": "goal",
+                "isHome": true,
+                "player": "A. Kramaric",
+                "score": "3 - 1"
+              },
+              {
+                "time": "89",
+                "type": "goal",
+                "isHome": false,
+                "player": "S. Machino",
+                "score": "3 - 2"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "source": "openligadb",
+    "match": {
+      "match_id": 72218,
+      "league_id": 4741,
+      "league": "1. Fußball-Bundesliga 2024/2025",
+      "status": "FT",
+      "match_time": "2024-08-24T13:30:00Z",
+      "time": "20:30",
+      "home_team": {
+        "id": 112,
+        "name": "SC Freiburg",
+        "score": 3
+      },
+      "away_team": {
+        "id": 16,
+        "name": "VfB Stuttgart",
+        "score": 1
+      }
+    },
+    "detail": {
+      "data_source": "openligadb",
+      "general": {
+        "round": "1. Spieltag",
+        "leagueId": 4741,
+        "leagueName": "1. Fußball-Bundesliga 2024/2025",
+        "matchTimeUTC": "2024-08-24T13:30:00Z"
+      },
+      "header": {
+        "teams": [
+          {
+            "id": 112,
+            "name": "SC Freiburg",
+            "score": 3
+          },
+          {
+            "id": 16,
+            "name": "VfB Stuttgart",
+            "score": 1
+          }
+        ],
+        "status": {
+          "started": true,
+          "finished": true,
+          "short": "FT",
+          "liveTime": "FT",
+          "utcTime": "2024-08-24T13:30:00Z",
+          "scoreStr": "3 - 1",
+          "startTimeStr": "20:30",
+          "leagueId": 4741,
+          "leagueName": "1. Fußball-Bundesliga 2024/2025"
+        }
+      },
+      "content": {
+        "matchFacts": {
+          "events": {
+            "events": [
+              {
+                "time": "2",
+                "type": "goal",
+                "isHome": false,
+                "player": "E. Demirovic",
+                "score": "0 - 1"
+              },
+              {
+                "time": "27",
+                "type": "goal",
+                "isHome": true,
+                "player": "L. Kübler",
+                "score": "1 - 1"
+              },
+              {
+                "time": "54",
+                "type": "goal",
+                "isHome": true,
+                "player": "R. Doan",
+                "score": "2 - 1"
+              },
+              {
+                "time": "61",
+                "type": "goal",
+                "isHome": true,
+                "player": "L. Kübler",
+                "score": "3 - 1"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "source": "openligadb",
+    "match": {
+      "match_id": 72219,
+      "league_id": 4741,
+      "league": "1. Fußball-Bundesliga 2024/2025",
+      "status": "FT",
+      "match_time": "2024-08-24T13:30:00Z",
+      "time": "20:30",
+      "home_team": {
+        "id": 95,
+        "name": "FC Augsburg",
+        "score": 2
+      },
+      "away_team": {
+        "id": 134,
+        "name": "SV Werder Bremen",
+        "score": 2
+      }
+    },
+    "detail": {
+      "data_source": "openligadb",
+      "general": {
+        "round": "1. Spieltag",
+        "leagueId": 4741,
+        "leagueName": "1. Fußball-Bundesliga 2024/2025",
+        "matchTimeUTC": "2024-08-24T13:30:00Z"
+      },
+      "header": {
+        "teams": [
+          {
+            "id": 95,
+            "name": "FC Augsburg",
+            "score": 2
+          },
+          {
+            "id": 134,
+            "name": "SV Werder Bremen",
+            "score": 2
+          }
+        ],
+        "status": {
+          "started": true,
+          "finished": true,
+          "short": "FT",
+          "liveTime": "FT",
+          "utcTime": "2024-08-24T13:30:00Z",
+          "scoreStr": "2 - 2",
+          "startTimeStr": "20:30",
+          "leagueId": 4741,
+          "leagueName": "1. Fußball-Bundesliga 2024/2025"
+        }
+      },
+      "content": {
+        "matchFacts": {
+          "events": {
+            "events": [
+              {
+                "time": "12",
+                "type": "goal",
+                "isHome": false,
+                "player": "F. Agu",
+                "score": "0 - 1"
+              },
+              {
+                "time": "16",
+                "type": "goal",
+                "isHome": true,
+                "player": "E. Rexhbiecaj",
+                "score": "1 - 1"
+              },
+              {
+                "time": "35",
+                "type": "goal",
+                "isHome": true,
+                "player": "S. Essende",
+                "score": "2 - 1"
+              },
+              {
+                "time": "58",
+                "type": "goal",
+                "isHome": false,
+                "player": "J. Njinmah",
+                "score": "2 - 2"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "source": "openligadb",
+    "match": {
+      "match_id": 72221,
+      "league_id": 4741,
+      "league": "1. Fußball-Bundesliga 2024/2025",
+      "status": "FT",
+      "match_time": "2024-08-24T13:30:00Z",
+      "time": "20:30",
+      "home_team": {
+        "id": 81,
+        "name": "1. FSV Mainz 05",
+        "score": 1
+      },
+      "away_team": {
+        "id": 80,
+        "name": "1. FC Union Berlin",
+        "score": 1
+      }
+    },
+    "detail": {
+      "data_source": "openligadb",
+      "general": {
+        "round": "1. Spieltag",
+        "leagueId": 4741,
+        "leagueName": "1. Fußball-Bundesliga 2024/2025",
+        "matchTimeUTC": "2024-08-24T13:30:00Z"
+      },
+      "header": {
+        "teams": [
+          {
+            "id": 81,
+            "name": "1. FSV Mainz 05",
+            "score": 1
+          },
+          {
+            "id": 80,
+            "name": "1. FC Union Berlin",
+            "score": 1
+          }
+        ],
+        "status": {
+          "started": true,
+          "finished": true,
+          "short": "FT",
+          "liveTime": "FT",
+          "utcTime": "2024-08-24T13:30:00Z",
+          "scoreStr": "1 - 1",
+          "startTimeStr": "20:30",
+          "leagueId": 4741,
+          "leagueName": "1. Fußball-Bundesliga 2024/2025"
+        }
+      },
+      "content": {
+        "matchFacts": {
+          "events": {
+            "events": [
+              {
+                "time": "53",
+                "type": "goal",
+                "isHome": true,
+                "player": "N. Amiri",
+                "score": "1 - 0"
+              },
+              {
+                "time": "74",
+                "type": "goal",
+                "isHome": false,
+                "player": "L. Benes",
+                "score": "1 - 1"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "source": "openligadb",
+    "match": {
+      "match_id": 72216,
+      "league_id": 4741,
+      "league": "1. Fußball-Bundesliga 2024/2025",
+      "status": "FT",
+      "match_time": "2024-08-24T16:30:00Z",
+      "time": "23:30",
+      "home_team": {
+        "id": 7,
+        "name": "Borussia Dortmund",
+        "score": 2
+      },
+      "away_team": {
+        "id": 91,
+        "name": "Eintracht Frankfurt",
+        "score": 0
+      }
+    },
+    "detail": {
+      "data_source": "openligadb",
+      "general": {
+        "round": "1. Spieltag",
+        "leagueId": 4741,
+        "leagueName": "1. Fußball-Bundesliga 2024/2025",
+        "matchTimeUTC": "2024-08-24T16:30:00Z"
+      },
+      "header": {
+        "teams": [
+          {
+            "id": 7,
+            "name": "Borussia Dortmund",
+            "score": 2
+          },
+          {
+            "id": 91,
+            "name": "Eintracht Frankfurt",
+            "score": 0
+          }
+        ],
+        "status": {
+          "started": true,
+          "finished": true,
+          "short": "FT",
+          "liveTime": "FT",
+          "utcTime": "2024-08-24T16:30:00Z",
+          "scoreStr": "2 - 0",
+          "startTimeStr": "23:30",
+          "leagueId": 4741,
+          "leagueName": "1. Fußball-Bundesliga 2024/2025"
+        }
+      },
+      "content": {
+        "matchFacts": {
+          "events": {
+            "events": [
+              {
+                "time": "72",
+                "type": "goal",
+                "isHome": true,
+                "player": "J. Bynoe-Gittens",
+                "score": "1 - 0"
+              },
+              {
+                "time": "90",
+                "type": "goal",
+                "isHome": true,
+                "player": "J. Bynoe-Gittens",
+                "score": "2 - 0"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "source": "openligadb",
+    "match": {
+      "match_id": 72220,
+      "league_id": 4741,
+      "league": "1. Fußball-Bundesliga 2024/2025",
+      "status": "FT",
+      "match_time": "2024-08-25T13:30:00Z",
+      "time": "20:30",
+      "home_team": {
+        "id": 131,
+        "name": "VfL Wolfsburg",
+        "score": 2
+      },
+      "away_team": {
+        "id": 40,
+        "name": "FC Bayern München",
+        "score": 3
+      }
+    },
+    "detail": {
+      "data_source": "openligadb",
+      "general": {
+        "round": "1. Spieltag",
+        "leagueId": 4741,
+        "leagueName": "1. Fußball-Bundesliga 2024/2025",
+        "matchTimeUTC": "2024-08-25T13:30:00Z"
+      },
+      "header": {
+        "teams": [
+          {
+            "id": 131,
+            "name": "VfL Wolfsburg",
+            "score": 2
+          },
+          {
+            "id": 40,
+            "name": "FC Bayern München",
+            "score": 3
+          }
+        ],
+        "status": {
+          "started": true,
+          "finished": true,
+          "short": "FT",
+          "liveTime": "FT",
+          "utcTime": "2024-08-25T13:30:00Z",
+          "scoreStr": "2 - 3",
+          "startTimeStr": "20:30",
+          "leagueId": 4741,
+          "leagueName": "1. Fußball-Bundesliga 2024/2025"
+        }
+      },
+      "content": {
+        "matchFacts": {
+          "events": {
+            "events": [
+              {
+                "time": "20",
+                "type": "goal",
+                "isHome": false,
+                "player": "J. Musiala",
+                "score": "0 - 1"
+              },
+              {
+                "time": "46",
+                "type": "goal",
+                "isHome": true,
+                "player": "L. Majer",
+                "score": "1 - 1"
+              },
+              {
+                "time": "55",
+                "type": "goal",
+                "isHome": true,
+                "player": "L. Majer",
+                "score": "2 - 1"
+              },
+              {
+                "time": "65",
+                "type": "goal",
+                "isHome": false,
+                "player": "H. Kane",
+                "score": "2 - 2"
+              },
+              {
+                "time": "82",
+                "type": "goal",
+                "isHome": false,
+                "player": "S. Gnabry",
+                "score": "2 - 3"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "source": "openligadb",
+    "match": {
+      "match_id": 72222,
+      "league_id": 4741,
+      "league": "1. Fußball-Bundesliga 2024/2025",
+      "status": "FT",
+      "match_time": "2024-08-25T15:30:00Z",
+      "time": "22:30",
+      "home_team": {
+        "id": 98,
+        "name": "FC St. Pauli",
+        "score": 0
+      },
+      "away_team": {
+        "id": 199,
+        "name": "1. FC Heidenheim 1846",
+        "score": 2
+      }
+    },
+    "detail": {
+      "data_source": "openligadb",
+      "general": {
+        "round": "1. Spieltag",
+        "leagueId": 4741,
+        "leagueName": "1. Fußball-Bundesliga 2024/2025",
+        "matchTimeUTC": "2024-08-25T15:30:00Z"
+      },
+      "header": {
+        "teams": [
+          {
+            "id": 98,
+            "name": "FC St. Pauli",
+            "score": 0
+          },
+          {
+            "id": 199,
+            "name": "1. FC Heidenheim 1846",
+            "score": 2
+          }
+        ],
+        "status": {
+          "started": true,
+          "finished": true,
+          "short": "FT",
+          "liveTime": "FT",
+          "utcTime": "2024-08-25T15:30:00Z",
+          "scoreStr": "0 - 2",
+          "startTimeStr": "22:30",
+          "leagueId": 4741,
+          "leagueName": "1. Fußball-Bundesliga 2024/2025"
+        }
+      },
+      "content": {
+        "matchFacts": {
+          "events": {
+            "events": [
+              {
+                "time": "66",
+                "type": "goal",
+                "isHome": false,
+                "player": "P. Wanner",
+                "score": "0 - 1"
+              },
+              {
+                "time": "82",
+                "type": "goal",
+                "isHome": false,
+                "player": "J. Schöppner",
+                "score": "0 - 2"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "source": "statsbomb",
+    "match": {
+      "match_id": 3869151,
+      "league_id": 43,
+      "league": "FIFA World Cup",
+      "status": "FT",
+      "match_time": "2022-12-03T18:00:00.000Z",
+      "time": "01:00",
+      "home_team": {
+        "id": 779,
+        "name": "Argentina",
+        "score": 2
+      },
+      "away_team": {
+        "id": 792,
+        "name": "Australia",
+        "score": 1
+      }
+    },
+    "detail": {
+      "data_source": "statsbomb",
+      "general": {
+        "venue": "Ahmad bin Ali Stadium",
+        "referee": "Szymon Marciniak",
+        "round": "Round of 16",
+        "leagueId": 43,
+        "leagueName": "FIFA World Cup",
+        "matchTimeUTC": "2022-12-03T18:00:00.000Z"
+      },
+      "header": {
+        "teams": [
+          {
+            "id": 779,
+            "name": "Argentina",
+            "score": 2
+          },
+          {
+            "id": 792,
+            "name": "Australia",
+            "score": 1
+          }
+        ],
+        "status": {
+          "started": true,
+          "finished": true,
+          "short": "FT",
+          "liveTime": "FT",
+          "utcTime": "2022-12-03T18:00:00.000Z",
+          "scoreStr": "2 - 1",
+          "startTimeStr": "01:00",
+          "leagueId": 43,
+          "leagueName": "FIFA World Cup"
+        }
+      },
+      "content": {
+        "lineup": {
+          "homeTeam": {
+            "formation": "4-3-3",
+            "players": [
+              {
+                "name": "Damián Emiliano Martínez",
+                "shirtNumber": 23,
+                "role": "Goalkeeper"
+              },
+              {
+                "name": "Nahuel Molina Lucero",
+                "shirtNumber": 26,
+                "role": "Right Back"
+              },
+              {
+                "name": "Cristian Gabriel Romero",
+                "shirtNumber": 13,
+                "role": "Right Center Back"
+              },
+              {
+                "name": "Nicolás Hernán Otamendi",
+                "shirtNumber": 19,
+                "role": "Left Center Back"
+              },
+              {
+                "name": "Marcos Javier Acuña",
+                "shirtNumber": 8,
+                "role": "Left Back"
+              },
+              {
+                "name": "Enzo Fernandez",
+                "shirtNumber": 24,
+                "role": "Center Defensive Midfield"
+              },
+              {
+                "name": "Rodrigo Javier De Paul",
+                "shirtNumber": 7,
+                "role": "Right Center Midfield"
+              },
+              {
+                "name": "Alexis Mac Allister",
+                "shirtNumber": 20,
+                "role": "Left Center Midfield"
+              },
+              {
+                "name": "Julián Álvarez",
+                "shirtNumber": 9,
+                "role": "Right Wing"
+              },
+              {
+                "name": "Alejandro Darío Gómez",
+                "shirtNumber": 17,
+                "role": "Left Wing"
+              },
+              {
+                "name": "Lionel Andrés Messi Cuccittini",
+                "shirtNumber": 10,
+                "role": "Center Forward"
+              }
+            ]
+          },
+          "awayTeam": {
+            "formation": "4-4-2",
+            "players": [
+              {
+                "name": "Mathew Ryan",
+                "shirtNumber": 1,
+                "role": "Goalkeeper"
+              },
+              {
+                "name": "Miloš Degenek",
+                "shirtNumber": 2,
+                "role": "Right Back"
+              },
+              {
+                "name": "Harry Souttar",
+                "shirtNumber": 19,
+                "role": "Right Center Back"
+              },
+              {
+                "name": "Kye Rowles",
+                "shirtNumber": 4,
+                "role": "Left Center Back"
+              },
+              {
+                "name": "Aziz Eraltay Behich",
+                "shirtNumber": 16,
+                "role": "Left Back"
+              },
+              {
+                "name": "Keanu Baccus",
+                "shirtNumber": 26,
+                "role": "Right Defensive Midfield"
+              },
+              {
+                "name": "Aaron Mooy",
+                "shirtNumber": 13,
+                "role": "Left Defensive Midfield"
+              },
+              {
+                "name": "Mathew Leckie",
+                "shirtNumber": 7,
+                "role": "Right Midfield"
+              },
+              {
+                "name": "Riley McGree",
+                "shirtNumber": 14,
+                "role": "Left Midfield"
+              },
+              {
+                "name": "Mitchell Thomas Duke",
+                "shirtNumber": 15,
+                "role": "Right Center Forward"
+              },
+              {
+                "name": "Jackson Irvine",
+                "shirtNumber": 22,
+                "role": "Left Center Forward"
+              }
+            ]
+          }
+        },
+        "matchFacts": {
+          "events": {
+            "events": [
+              {
+                "time": "14",
+                "isHome": false,
+                "player": "Jackson Irvine",
+                "type": "card",
+                "card": "yellow"
+              },
+              {
+                "time": "34",
+                "isHome": true,
+                "player": "Lionel Andrés Messi Cuccittini",
+                "type": "goal",
+                "score": "1 - 0"
+              },
+              {
+                "time": "37",
+                "isHome": false,
+                "player": "Miloš Degenek",
+                "type": "card",
+                "card": "yellow"
+              },
+              {
+                "time": "49",
+                "isHome": true,
+                "player": "Alejandro Darío Gómez",
+                "type": "sub",
+                "subOut": "Alejandro Darío Gómez",
+                "subIn": "Lisandro Martínez"
+              },
+              {
+                "time": "56",
+                "isHome": true,
+                "player": "Julián Álvarez",
+                "type": "goal",
+                "score": "2 - 0"
+              },
+              {
+                "time": "57",
+                "isHome": false,
+                "player": "Riley McGree",
+                "type": "sub",
+                "subOut": "Riley McGree",
+                "subIn": "Craig Goodwin"
+              },
+              {
+                "time": "57",
+                "isHome": false,
+                "player": "Keanu Baccus",
+                "type": "sub",
+                "subOut": "Keanu Baccus",
+                "subIn": "Ajdin Hrustic"
+              },
+              {
+                "time": "71",
+                "isHome": true,
+                "player": "Julián Álvarez",
+                "type": "sub",
+                "subOut": "Julián Álvarez",
+                "subIn": "Lautaro Javier Martínez"
+              },
+              {
+                "time": "71",
+                "isHome": true,
+                "player": "Marcos Javier Acuña",
+                "type": "sub",
+                "subOut": "Marcos Javier Acuña",
+                "subIn": "Nicolás Alejandro Tagliafico"
+              },
+              {
+                "time": "71",
+                "isHome": false,
+                "player": "Mitchell Thomas Duke",
+                "type": "sub",
+                "subOut": "Mitchell Thomas Duke",
+                "subIn": "Jamie MacLaren"
+              },
+              {
+                "time": "71",
+                "isHome": false,
+                "player": "Mathew Leckie",
+                "type": "sub",
+                "subOut": "Mathew Leckie",
+                "subIn": "Garang Kuol"
+              },
+              {
+                "time": "71",
+                "isHome": false,
+                "player": "Miloš Degenek",
+                "type": "sub",
+                "subOut": "Miloš Degenek",
+                "subIn": "Fran Karačić"
+              },
+              {
+                "time": "76",
+                "isHome": false,
+                "player": "Enzo Fernandez",
+                "type": "goal",
+                "score": "2 - 1"
+              },
+              {
+                "time": "79",
+                "isHome": true,
+                "player": "Nahuel Molina Lucero",
+                "type": "sub",
+                "subOut": "Nahuel Molina Lucero",
+                "subIn": "Exequiel Alejandro Palacios"
+              },
+              {
+                "time": "79",
+                "isHome": true,
+                "player": "Alexis Mac Allister",
+                "type": "sub",
+                "subOut": "Alexis Mac Allister",
+                "subIn": "Gonzalo Ariel Montiel"
+              }
+            ]
+          }
+        },
+        "stats": {
+          "Periods": {
+            "All": {
+              "stats": [
+                {
+                  "stats": [
+                    {
+                      "title": "Total Shots",
+                      "stats": [
+                        14,
+                        5
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+]
