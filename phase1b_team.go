@@ -595,39 +595,7 @@ func goalFixtureResult(f goalFixture, teamULID string) string {
 
 // goalTeamFixtureItem แปลง fixture เป็นรูป FixtureMatch ที่ team/client.tsx อ่าน
 func goalTeamFixtureItem(f goalFixture) map[string]interface{} {
-	statusShort := goalStatusString(f)
-	finished := goalFixtureFinished(f)
-
-	homeScore := goalIntScore(firstNonNil(f.HomeTeamScore, f.HomeTeamFT))
-	awayScore := goalIntScore(firstNonNil(f.AwayTeamScore, f.AwayTeamFT))
-	scoreStr := ""
-	if f.HomeTeamScore != nil || f.HomeTeamFT != nil || f.AwayTeamScore != nil || f.AwayTeamFT != nil {
-		scoreStr = fmt.Sprintf("%d - %d", homeScore, awayScore)
-	}
-
-	_, _, _, homeName, homeBadge, awayName, awayBadge := goalNameBundle(f)
-
-	item := map[string]interface{}{
-		"id":      f.APIID,
-		"timeUTC": f.KickoffUTC,
-		"status": map[string]interface{}{
-			"finished": finished,
-			"scoreStr": scoreStr,
-			"reason": map[string]interface{}{
-				"short": statusShort,
-			},
-		},
-		"home": map[string]interface{}{
-			"id":   f.HomeTeamID,
-			"name": homeName,
-			"logo": homeBadge,
-		},
-		"away": map[string]interface{}{
-			"id":   f.AwayTeamID,
-			"name": awayName,
-			"logo": awayBadge,
-		},
-	}
+	item := goalLeagueFixtureItem(f)
 	if f.LeagueName != "" {
 		item["tournament"] = map[string]interface{}{"name": f.LeagueName}
 	}
