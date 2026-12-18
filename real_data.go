@@ -616,8 +616,8 @@ func getLeagueMetadata(id, name string) leagueMetaInfo {
 	switch id {
 	case "87", "4335":
 		return leagueMetaInfo{defendingChampion: "Real Madrid", mostTitles: "Real Madrid (36 สมัย)", totalTeams: 20, totalMatches: 380, totalGoals: 1005, avgGoalsPerMatch: 2.64, confederation: "UEFA (Spain)"}
-	case "54", "4331":
-		return leagueMetaInfo{defendingChampion: "Bayer Leverkusen", mostTitles: "Bayern Munich (33 สมัย)", totalTeams: 18, totalMatches: 306, totalGoals: 985, avgGoalsPerMatch: 3.22, confederation: "UEFA (Germany)"}
+	case "54", "4331", "175":
+		return leagueMetaInfo{totalTeams: 18, totalMatches: 306, totalGoals: 985, avgGoalsPerMatch: 3.22, confederation: "UEFA (Germany)"}
 	case "55", "4332":
 		return leagueMetaInfo{defendingChampion: "Inter", mostTitles: "Juventus (36 สมัย)", totalTeams: 20, totalMatches: 380, totalGoals: 928, avgGoalsPerMatch: 2.44, confederation: "UEFA (Italy)"}
 	case "53", "4334":
